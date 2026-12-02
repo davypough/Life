@@ -24,7 +24,7 @@ Drawn from "What Is Life?" and "The Chain of Life" (Medium, Nov 2026).
 - **persist / propagate / evolvable** — the three levels at which a pattern can last: outlasting its parts, outlasting the things that carry it, and having its variations outlast their carriers. *Glossary:* Level of continuation; Propagation; Evolvability.
 - **evolvable / evolvability** — carrying variants forward so selection can act on them, by any means, living or not (prions, viruses). *Glossary:* Evolvability. Heredity is evolvability achieved through a living system's own processes.
 - **level** — one of the three levels above. *Avoid:* tier, stage, layer.
-- **continuation condition / X continues only while** — a condition that must hold for a capability to keep going, whether the surroundings or an addition meets it (the rock pore, later a membrane, keeping the parts together). Use the noun or the verb phrase "regeneration continues only while..." consistently. *Glossary:* Continuation condition. *Avoid:* need/needs as the term, requirement, requires, prerequisite ("depends on" is reserved for the chain), support condition (retired).
+- **continuation condition / X continues only while** — a condition that must hold for a capability to keep going, whether the surroundings or an addition meets it (the rock pore, later a membrane, keeping the parts together). Use the noun or the verb phrase "regeneration continues only while..." consistently. *Glossary:* Continuation condition. *Avoid:* need/needs as the term, requirement, requires, prerequisite ("depends on" is reserved for the chain), support condition (retired). In articles, a condition is *satisfied* ("each addition satisfies a condition its surroundings could otherwise satisfy"); the study says *met*. *Avoid* "does a job" (too casual).
 - **evolutionary rescue** — a lineage surviving a change in its surroundings by carrying forward new variations that suit them, when no reachable site keeps the old conditions. *Glossary:* none yet (environment view, *Evolutionary rescue*). *Avoid:* adaptation as a synonym (adaptation need not save a lineage).
 
 ## System and parts
@@ -48,7 +48,8 @@ Drawn from "What Is Life?" and "The Chain of Life" (Medium, Nov 2026).
 ## Relations
 
 - **depends on / chain** — B depends on A when B cannot occur without A, but A can occur without B. "Chain" for a sequence of such dependencies. *Glossary:* Dependency; dependency chain. *Avoid:* hierarchy for the chain itself (keep "hierarchy" for the study's title), builds on (acceptable informally, but "depends on" for the claim).
-- **addition** — something beyond a capability, such as a membrane ("an addition rather than a requirement"). *Glossary:* Elaboration (synonym: addition). See open choices.
+- **addition** — a part a living thing makes that its rebuilding doesn't depend on, though it can help it stay alive, such as a membrane ("an addition rather than a requirement") or catalase. Each addition does a job its surroundings could otherwise do. *Glossary:* Elaboration (synonym: addition). Default term in articles (decided 2026-11-30 for article 3; may be revised by context); "elaboration" mentioned once, in a note, as the full study's term.
+- **entrenched / separable** — an addition is entrenched when other parts of the system have come to rely on it, so losing it costs more than the condition it satisfies (the cell's membrane, which holds the transport proteins); separable when losing it costs only that condition (catalase in *Prochlorococcus*'s ancestors). *Glossary:* Entrenchment. *Avoid:* integrated (reserved for collectives), embedded, non-factorizable (except when citing Stegemann).
 
 ## Running examples
 
@@ -57,5 +58,4 @@ A/B molecules in a rock pore (and the pore field linked by channels); candle fla
 ## Open choices (to settle)
 
 - **variant vs. variation** — both appear in "The Chain of Life" ("particular variations" for heredity; "variants" for prions and crystals). Pick one, or fix a distinction (e.g., *variant* = the thing carried, *variation* = differences among them).
-- **addition vs. elaboration** — which to use in articles when elaborations come up.
 - **regeneration vs. organizational regeneration** — whether the short form is the default after first mention in every article.

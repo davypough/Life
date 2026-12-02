@@ -30,6 +30,7 @@ This file is the primary home for the study's definitions. Other files use these
 
 - **Base capability:** the form of renewal, in living systems, that meets the continuation principle at one level: organizational regeneration (living system), reproduction (lineage), or heredity (evolving lineage). It is identified by what it renews under suitable conditions, not by the particular processes or physical means involved, so it may have different realizations. Without its base capability, nothing continues at that level.
 - **Elaboration** (synonym: **addition**): a contribution beyond a base capability, in which a living system produces and renews means that meet a continuation condition the environment might otherwise meet.
+- **Entrenchment:** of an elaboration in a developed system, the degree to which other means of that system rely on it, so that losing it costs more than the continuation condition it meets. An elaboration provided by a new component is usually separable at first; one provided by an existing component begins as entrenched as that component. Entrenchment is distinct from necessity, which concerns a continuation condition in a stated environment, and from integration, which concerns members of a collective (Basis, *Logic of elaboration*; realization view, *Observations*). The term follows Wimsatt's generative entrenchment.[^wimsatt1986]
 
 ## Continuation and levels
 
@@ -130,3 +131,5 @@ This file is the primary home for the study's definitions. Other files use these
 [^clarke2010]: Clarke (2010); see reading-list.md.
 
 [^godfreysmith2009]: Godfrey-Smith (2009); see reading-list.md.
+
+[^wimsatt1986]: Wimsatt (1986); see reading-list.md.
